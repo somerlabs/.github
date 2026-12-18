@@ -1,2 +1,15 @@
-# .github
-Welcome to somerlabs github account!
+# Somer Labs
+
+**AI agents you can answer for.**
+
+Somer Labs is building a control plane for production AI in regulated industries: one permission model, one audit trail, and evidence behind every decision.
+
+The platform has three layers:
+
+- **Agentic Factory** builds agents.
+- **AI Gateway** governs what they can do.
+- **Knowledge Layer** grounds them in your data.
+
+We're in private beta and onboarding a small number of design partners.
+
+[somerlabs.co.uk](https://somerlabs.co.uk) · [hello@somerlabs.co.uk](mailto:hello@somerlabs.co.uk)
